@@ -35,6 +35,18 @@
       "ar": "خدمات حكومية",
       "en": "Government services",
       "icon": "building"
+    },
+    {
+      "id": "transport",
+      "ar": "سفر ونقل",
+      "en": "Travel & transport",
+      "icon": "globe"
+    },
+    {
+      "id": "landline",
+      "ar": "أرقام كاملة",
+      "en": "Full numbers",
+      "icon": "phone"
     }
   ],
   "sources": {
@@ -77,9 +89,47 @@
       "ar": "وزارة الصحة والسكان — الأسئلة الشائعة",
       "en": "Ministry of Health & Population — FAQ",
       "url": "https://www.mohp.gov.eg/FAQ.aspx"
+    },
+    "tra": {
+      "ar": "الجهاز القومي لتنظيم الاتصالات — أرقام التليفونات المهمة",
+      "en": "National Telecom Regulatory Authority — Important Telephone Numbers",
+      "url": "https://www.tra.gov.eg/en/atrc-faq/important-telephone-numbers/"
+    },
+    "kfs": {
+      "ar": "محافظة كفر الشيخ — دليل الهاتف والأرقام الهامة",
+      "en": "Kafr El-Sheikh Governorate — Telephone & Key Numbers Directory",
+      "url": "https://kfs.gov.eg/directory"
+    },
+    "minia": {
+      "ar": "محافظة المنيا — تليفونات الطوارئ",
+      "en": "Minia Governorate — Emergency Telephone Numbers",
+      "url": "http://www.minia.gov.eg/New_Tourism/emergency-numbers.aspx"
+    },
+    "egyptair": {
+      "ar": "مصر للطيران — مركز الاتصال",
+      "en": "EGYPTAIR — Call Center",
+      "url": "https://www.egyptair.com/en/contact-us/Pages/EgyptAir-Call-Center.aspx"
+    },
+    "cairoairport": {
+      "ar": "مطار القاهرة الدولي — اتصل بنا",
+      "en": "Cairo International Airport — Contact Us",
+      "url": "https://www.cairo-airport.com/en-us/contact-us"
     }
   },
   "numbers": [
+    {
+      "id": "general-emergency",
+      "num": "112",
+      "cats": [
+        "emergency"
+      ],
+      "ar": "الطوارئ العامة",
+      "en": "General Emergency",
+      "desc_ar": "الرقم الموحد للطوارئ: الشرطة والإسعاف والمطافئ.",
+      "desc_en": "Unified emergency number for police, ambulance and fire.",
+      "src": "kfs",
+      "quick": true
+    },
     {
       "id": "police",
       "num": "122",
@@ -118,6 +168,18 @@
       "desc_en": "Fires, rescue operations, building collapses and major incidents.",
       "src": "moi",
       "quick": true
+    },
+    {
+      "id": "highway",
+      "num": "01221110000",
+      "cats": [
+        "emergency"
+      ],
+      "ar": "نجدة الطرق السريعة",
+      "en": "Highway Emergency",
+      "desc_ar": "أعطال وحوادث على الطرق السريعة والمحاور (الإدارة العامة للمرور).",
+      "desc_en": "Breakdowns and accidents on highways and major corridors (Traffic Department).",
+      "src": "moi"
     },
     {
       "id": "traffic",
@@ -166,18 +228,6 @@
       "en": "Cybercrime Unit",
       "desc_ar": "بلاغات الابتزاز الإلكتروني والنصب والتهديد والجرائم عبر الإنترنت.",
       "desc_en": "Report online extortion, fraud, threats and internet crimes.",
-      "src": "moi"
-    },
-    {
-      "id": "highway",
-      "num": "01221110000",
-      "cats": [
-        "emergency"
-      ],
-      "ar": "نجدة الطرق السريعة",
-      "en": "Highway Emergency",
-      "desc_ar": "أعطال وحوادث على الطرق السريعة والمحاور (الإدارة العامة للمرور).",
-      "desc_en": "Breakdowns and accidents on highways and major corridors (Traffic Department).",
       "src": "moi"
     },
     {
@@ -277,6 +327,78 @@
       "src": "cpa"
     },
     {
+      "id": "local-trunk",
+      "num": "100",
+      "cats": [
+        "utilities"
+      ],
+      "ar": "ترنك المكالمات المحلية",
+      "en": "Local Call Trunk",
+      "desc_ar": "كود الاتصال بالمكالمات المحلية من الخطوط الأرضية.",
+      "desc_en": "Dialling code for local calls on landlines.",
+      "src": "qaliobia"
+    },
+    {
+      "id": "intl-trunk",
+      "num": "120",
+      "cats": [
+        "utilities"
+      ],
+      "ar": "ترنك المكالمات الدولية",
+      "en": "International Call Trunk",
+      "desc_ar": "كود الاتصال بالمكالمات الدولية من الخطوط الأرضية.",
+      "desc_en": "Dialling code for international calls from landlines.",
+      "src": "qaliobia"
+    },
+    {
+      "id": "intl-directory",
+      "num": "144",
+      "cats": [
+        "utilities"
+      ],
+      "ar": "استعلامات الدليل الدولي",
+      "en": "International Directory Inquiries",
+      "desc_ar": "الاستعلام عن أرقام تليفونات دولية من داخل مصر.",
+      "desc_en": "Look up international telephone numbers from inside Egypt.",
+      "src": "qaliobia"
+    },
+    {
+      "id": "bill-inquiries",
+      "num": "177",
+      "cats": [
+        "utilities"
+      ],
+      "ar": "استعلامات فاتورة الهاتف",
+      "en": "Phone Bill Inquiries",
+      "desc_ar": "الاستعلام عن فاتورة التليفون الأرضي.",
+      "desc_en": "Inquire about a landline phone bill.",
+      "src": "qaliobia"
+    },
+    {
+      "id": "telegraph",
+      "num": "124",
+      "cats": [
+        "utilities"
+      ],
+      "ar": "التلغراف",
+      "en": "Telegraph",
+      "desc_ar": "إرسال برقية تلغرافية عن طريق التليفون.",
+      "desc_en": "Send a telegram by telephone.",
+      "src": "qaliobia"
+    },
+    {
+      "id": "speaking-clock",
+      "num": "150",
+      "cats": [
+        "utilities"
+      ],
+      "ar": "الساعة الناطقة",
+      "en": "Speaking Clock",
+      "desc_ar": "خدمة الوقت والتاريخ المسموعة.",
+      "desc_en": "Recorded time and date service.",
+      "src": "qaliobia"
+    },
+    {
       "id": "drug-complaints",
       "num": "19562",
       "cats": [
@@ -299,6 +421,42 @@
       "desc_ar": "استفسارات منتفعي هيئة التأمين الصحي، ومنها حجز مواعيد لجان الكبد.",
       "desc_en": "Inquiries for Health Insurance beneficiaries, including liver committee appointments.",
       "src": "mohp"
+    },
+    {
+      "id": "flu-ops",
+      "num": "105",
+      "cats": [
+        "health"
+      ],
+      "ar": "غرفة عمليات مكافحة إنفلونزا الطيور والخنازير",
+      "en": "Bird & Swine Flu Operations Room",
+      "desc_ar": "غرفة عمليات لمتابعة الأمراض الوبائية وإنفلونزا الطيور والخنازير.",
+      "desc_en": "Operations room for epidemic disease and bird and swine flu follow-up.",
+      "src": "qaliobia"
+    },
+    {
+      "id": "critical-care",
+      "num": "16474",
+      "cats": [
+        "health"
+      ],
+      "ar": "الرعاية الحرجة والعاجلة",
+      "en": "Critical & Emergency Care",
+      "desc_ar": "خط ساخن للرعاية الحرجة والحالات العاجلة.",
+      "desc_en": "Hotline for critical care and emergency cases.",
+      "src": "kfs"
+    },
+    {
+      "id": "addiction",
+      "num": "16023",
+      "cats": [
+        "health"
+      ],
+      "ar": "مكافحة وعلاج الإدمان",
+      "en": "Anti-Addiction Hotline",
+      "desc_ar": "خط ساخن للمشورة والعلاج من الإدمان.",
+      "desc_en": "Hotline for addiction counselling and treatment.",
+      "src": "kfs"
     },
     {
       "id": "crisis-room",
@@ -395,6 +553,338 @@
       "desc_ar": "الاستعلام عن أرقام التليفونات الأرضية.",
       "desc_en": "Look up landline telephone numbers.",
       "src": "qaliobia"
+    },
+    {
+      "id": "civil-registry-disability",
+      "num": "15341",
+      "cats": [
+        "government"
+      ],
+      "ar": "الأحوال المدنية — ذوي الهمم",
+      "en": "Civil Registry — Persons with Disabilities",
+      "desc_ar": "خدمات قطاع الأحوال المدنية لذوي الهمم.",
+      "desc_en": "Civil registry services for persons with disabilities.",
+      "src": "moi"
+    },
+    {
+      "id": "moi",
+      "num": "138",
+      "cats": [
+        "government"
+      ],
+      "ar": "وزارة الداخلية",
+      "en": "Ministry of Interior",
+      "desc_ar": "الخط العام لوزارة الداخلية.",
+      "desc_en": "General line for the Ministry of Interior.",
+      "src": "kfs"
+    },
+    {
+      "id": "awqaf",
+      "num": "107",
+      "cats": [
+        "government"
+      ],
+      "ar": "الأوقاف",
+      "en": "Awqaf Authority",
+      "desc_ar": "الخط العام لهيئة الأوقاف المصرية.",
+      "desc_en": "General line for the Egyptian Awqaf Authority.",
+      "src": "kfs"
+    },
+    {
+      "id": "women-committee",
+      "num": "1560",
+      "cats": [
+        "government"
+      ],
+      "ar": "لجنة المرأة",
+      "en": "Women's Committee",
+      "desc_ar": "خط لجنة المرأة بالمحافظة للدعم والمشورة.",
+      "desc_en": "Governorate women's committee line for support and advice.",
+      "src": "kfs"
+    },
+    {
+      "id": "disability",
+      "num": "15044",
+      "cats": [
+        "government"
+      ],
+      "ar": "ذوي الهمم",
+      "en": "Persons with Disabilities",
+      "desc_ar": "خدمات ودعم الأشخاص ذوي الهمم.",
+      "desc_en": "Services and support for persons with disabilities.",
+      "src": "kfs"
+    },
+    {
+      "id": "administrative-control",
+      "num": "16100",
+      "cats": [
+        "government"
+      ],
+      "ar": "هيئة الرقابة الإدارية",
+      "en": "Administrative Control Authority",
+      "desc_ar": "الإبلاغ عن المخالفات الإدارية والفساد.",
+      "desc_en": "Report administrative violations and corruption.",
+      "src": "kfs"
+    },
+    {
+      "id": "egypt-post",
+      "num": "16789",
+      "cats": [
+        "government"
+      ],
+      "ar": "البريد المصري",
+      "en": "Egypt Post",
+      "desc_ar": "استفسارات وشكاوى خدمات البريد المصري.",
+      "desc_en": "Inquiries and complaints about Egypt Post services.",
+      "src": "kfs"
+    },
+    {
+      "id": "investment-authority",
+      "num": "16044",
+      "cats": [
+        "government"
+      ],
+      "ar": "الهيئة العامة للاستثمار",
+      "en": "Investment Authority",
+      "desc_ar": "خدمات واستفسارات المستثمرين.",
+      "desc_en": "Investor services and inquiries.",
+      "src": "kfs"
+    },
+    {
+      "id": "admin-prosecution",
+      "num": "16177",
+      "cats": [
+        "government"
+      ],
+      "ar": "النيابة الإدارية",
+      "en": "Administrative Prosecution",
+      "desc_ar": "تقديم بلاغات ومتابعة قضايا النيابة الإدارية.",
+      "desc_en": "File reports and follow cases with the Administrative Prosecution.",
+      "src": "kfs"
+    },
+    {
+      "id": "education",
+      "num": "19151",
+      "cats": [
+        "government"
+      ],
+      "ar": "وزارة التربية والتعليم",
+      "en": "Ministry of Education",
+      "desc_ar": "استفسارات وشكاوى المدارس والتعليم قبل الجامعي.",
+      "desc_en": "Inquiries and complaints about schools and pre-university education.",
+      "src": "kfs"
+    },
+    {
+      "id": "tourism-ministry",
+      "num": "19654",
+      "cats": [
+        "government"
+      ],
+      "ar": "وزارة السياحة",
+      "en": "Ministry of Tourism",
+      "desc_ar": "استفسارات وشكاوى القطاع السياحي.",
+      "desc_en": "Inquiries and complaints about the tourism sector.",
+      "src": "kfs"
+    },
+    {
+      "id": "defence",
+      "num": "19136",
+      "cats": [
+        "government"
+      ],
+      "ar": "وزارة الدفاع",
+      "en": "Ministry of Defence",
+      "desc_ar": "الخط العام لوزارة الدفاع والتجنيد.",
+      "desc_en": "General line for the Ministry of Defence and conscription.",
+      "src": "kfs"
+    },
+    {
+      "id": "trade-industry",
+      "num": "19805",
+      "cats": [
+        "government"
+      ],
+      "ar": "وزارة التجارة والصناعة",
+      "en": "Ministry of Trade & Industry",
+      "desc_ar": "استفسارات وشكاوى التجارة والصناعة.",
+      "desc_en": "Inquiries and complaints about trade and industry.",
+      "src": "kfs"
+    },
+    {
+      "id": "roads-bridges",
+      "num": "19487",
+      "cats": [
+        "government"
+      ],
+      "ar": "الهيئة العامة للطرق والكباري",
+      "en": "Roads & Bridges Authority",
+      "desc_ar": "بلاغات واستفسارات عن الطرق والكباري.",
+      "desc_en": "Reports and inquiries about roads and bridges.",
+      "src": "kfs"
+    },
+    {
+      "id": "justice",
+      "num": "19379",
+      "cats": [
+        "government"
+      ],
+      "ar": "وزارة العدل",
+      "en": "Ministry of Justice",
+      "desc_ar": "استفسارات خدمات وزارة العدل.",
+      "desc_en": "Inquiries about Ministry of Justice services.",
+      "src": "kfs"
+    },
+    {
+      "id": "cairo-airport-t1",
+      "num": "0226550000",
+      "cats": [
+        "transport",
+        "landline"
+      ],
+      "ar": "مطار القاهرة — المحطة 1",
+      "en": "Cairo Airport — Terminal 1",
+      "desc_ar": "الخط الرئيسي لمبنى المحطة 1 بمطار القاهرة الدولي.",
+      "desc_en": "Main line for Terminal 1 at Cairo International Airport.",
+      "src": "cairoairport",
+      "display": "02 2655 0000"
+    },
+    {
+      "id": "cairo-airport-t1-alt",
+      "num": "0226553333",
+      "cats": [
+        "transport",
+        "landline"
+      ],
+      "ar": "مطار القاهرة — المحطة 1 (خط إضافي)",
+      "en": "Cairo Airport — Terminal 1 (Extra Line)",
+      "desc_ar": "خط إضافي للاستعلامات بمبنى المحطة 1.",
+      "desc_en": "Additional inquiries line for Terminal 1.",
+      "src": "minia",
+      "display": "02 2655 3333"
+    },
+    {
+      "id": "cairo-airport-t2",
+      "num": "0226552029",
+      "cats": [
+        "transport",
+        "landline"
+      ],
+      "ar": "مطار القاهرة — المحطة 2",
+      "en": "Cairo Airport — Terminal 2",
+      "desc_ar": "خط استعلامات مبنى المحطة 2.",
+      "desc_en": "Inquiries line for Terminal 2.",
+      "src": "minia",
+      "display": "02 2655 2029"
+    },
+    {
+      "id": "cairo-airport-t2-alt",
+      "num": "0226552222",
+      "cats": [
+        "transport",
+        "landline"
+      ],
+      "ar": "مطار القاهرة — المحطة 2 (خط إضافي)",
+      "en": "Cairo Airport — Terminal 2 (Extra Line)",
+      "desc_ar": "خط إضافي للاستعلامات بمبنى المحطة 2.",
+      "desc_en": "Additional inquiries line for Terminal 2.",
+      "src": "minia",
+      "display": "02 2655 2222"
+    },
+    {
+      "id": "cairo-airport-info",
+      "num": "0226966300",
+      "cats": [
+        "transport",
+        "landline"
+      ],
+      "ar": "مطار القاهرة — الاستعلامات",
+      "en": "Cairo Airport — General Inquiries",
+      "desc_ar": "خط الاستعلامات العام لمطار القاهرة الدولي.",
+      "desc_en": "General information line for Cairo International Airport.",
+      "src": "cairoairport",
+      "display": "02 2696 6300"
+    },
+    {
+      "id": "railway-inquiries",
+      "num": "0225753555",
+      "cats": [
+        "transport",
+        "landline"
+      ],
+      "ar": "السكة الحديد — استعلامات",
+      "en": "Railway — Inquiries",
+      "desc_ar": "استعلامات مواعيد القطارات بهيئة سكك حديد مصر.",
+      "desc_en": "Train schedule inquiries at Egyptian National Railways.",
+      "src": "minia",
+      "display": "02 2575 3555"
+    },
+    {
+      "id": "egyptair-mobile",
+      "num": "1717",
+      "cats": [
+        "transport"
+      ],
+      "ar": "مصر للطيران — موبايل",
+      "en": "EGYPTAIR — Mobile",
+      "desc_ar": "مركز اتصالات مصر للطيران من أي موبايل داخل مصر.",
+      "desc_en": "EGYPTAIR call centre from any mobile inside Egypt.",
+      "src": "egyptair"
+    },
+    {
+      "id": "egyptair-landline",
+      "num": "090070000",
+      "cats": [
+        "transport",
+        "landline"
+      ],
+      "ar": "مصر للطيران — أرضي",
+      "en": "EGYPTAIR — Landline",
+      "desc_ar": "مركز اتصالات مصر للطيران من الخط الأرضي.",
+      "desc_en": "EGYPTAIR call centre from a landline.",
+      "src": "egyptair",
+      "display": "0900 70000"
+    },
+    {
+      "id": "passports-1",
+      "num": "0227956302",
+      "cats": [
+        "landline",
+        "government"
+      ],
+      "ar": "الجوازات — الخط الأول",
+      "en": "Passports — Line 1",
+      "desc_ar": "استفسارات إدارة الجوازات والهجرة والجنسية.",
+      "desc_en": "Inquiries for the Passports, Immigration and Nationality Administration.",
+      "src": "moi",
+      "display": "02 2795 6302"
+    },
+    {
+      "id": "passports-2",
+      "num": "0227956303",
+      "cats": [
+        "landline",
+        "government"
+      ],
+      "ar": "الجوازات — الخط الثاني",
+      "en": "Passports — Line 2",
+      "desc_ar": "خط ثانٍ لاستفسارات إدارة الجوازات والهجرة والجنسية.",
+      "desc_en": "Second inquiries line for the Passports, Immigration and Nationality Administration.",
+      "src": "moi",
+      "display": "02 2795 6303"
+    },
+    {
+      "id": "work-permits",
+      "num": "01019862894",
+      "cats": [
+        "landline",
+        "government"
+      ],
+      "ar": "تصاريح العمل",
+      "en": "Work Permits",
+      "desc_ar": "استفسارات تصاريح العمل.",
+      "desc_en": "Work permit inquiries.",
+      "src": "moi",
+      "display": "0101 986 2894"
     }
   ]
 }
