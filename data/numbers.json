@@ -284,8 +284,8 @@
       ],
       "ar": "شكاوى الصيدليات والأدوية",
       "en": "Pharmacy & Drug Complaints",
-      "desc_ar": "بلاغات الأدوية المغشوشة أو المهربة أو رفض بيع الدواء.",
-      "desc_en": "Report counterfeit, smuggled or refused medicines.",
+      "desc_ar": "بلاغات الأدوية المغشوشة أو المهربة عبر الخط الساخن لجهاز حماية المستهلك.",
+      "desc_en": "Report counterfeit or smuggled medicines via the Consumer Protection hotline.",
       "src": "cpa"
     },
     {
@@ -296,8 +296,8 @@
       ],
       "ar": "التأمين الصحي — استفسارات",
       "en": "Health Insurance — Inquiries",
-      "desc_ar": "استفسارات منتفعي التأمين الصحي ومواعيد اللجان الطبية.",
-      "desc_en": "Inquiries for health insurance beneficiaries and medical committee appointments.",
+      "desc_ar": "استفسارات منتفعي هيئة التأمين الصحي، ومنها حجز مواعيد لجان الكبد.",
+      "desc_en": "Inquiries for Health Insurance beneficiaries, including liver committee appointments.",
       "src": "mohp"
     },
     {
@@ -380,8 +380,8 @@
       ],
       "ar": "جهاز شئون البيئة",
       "en": "Environmental Affairs Agency",
-      "desc_ar": "بلاغات التلوث وأدخنة المصانع والمخلفات البيئية.",
-      "desc_en": "Report pollution, factory smoke and environmental waste.",
+      "desc_ar": "غرفة عمليات جهاز شئون البيئة لبلاغات التلوث والمخالفات البيئية.",
+      "desc_en": "Environment Agency operations room for pollution and environmental violations.",
       "src": "qaliobia"
     },
     {
