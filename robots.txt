@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://egypt-emergency-numbers.vercel.app/sitemap.xml
