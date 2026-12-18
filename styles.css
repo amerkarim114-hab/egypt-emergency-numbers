@@ -506,6 +506,14 @@ main { max-width: var(--maxw); margin: 0 auto; padding: 0 16px 40px; }
   word-break: break-all;
 }
 
+/* Full landline numbers: keep the grouped digits on one line and slightly smaller. */
+.card-num.long {
+  font-size: clamp(19px, 5.4vw, 26px);
+  letter-spacing: .2px;
+  white-space: nowrap;
+  word-break: normal;
+}
+
 .card-desc {
   margin: 0;
   color: var(--muted);
