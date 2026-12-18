@@ -1,0 +1,400 @@
+{
+  "meta": {
+    "name_ar": "دليل أرقام الطوارئ والخدمات الرسمية في مصر",
+    "name_en": "Egypt Emergency & Official Numbers Directory",
+    "updated": "2026-12-18",
+    "site_url": "https://egypt-emergency-numbers.vercel.app/"
+  },
+  "categories": [
+    {
+      "id": "emergency",
+      "ar": "طوارئ فورية",
+      "en": "Emergency",
+      "icon": "siren"
+    },
+    {
+      "id": "security",
+      "ar": "أمن",
+      "en": "Security",
+      "icon": "shield"
+    },
+    {
+      "id": "utilities",
+      "ar": "مرافق",
+      "en": "Utilities",
+      "icon": "bolt"
+    },
+    {
+      "id": "health",
+      "ar": "صحة ودواء",
+      "en": "Health & medicine",
+      "icon": "heart"
+    },
+    {
+      "id": "government",
+      "ar": "خدمات حكومية",
+      "en": "Government services",
+      "icon": "building"
+    }
+  ],
+  "sources": {
+    "moi": {
+      "ar": "وزارة الداخلية — أرقام الخدمات الجماهيرية",
+      "en": "Ministry of Interior — Public Service Numbers",
+      "url": "https://moi.gov.eg/home/EmergancyNumber"
+    },
+    "orange": {
+      "ar": "أورنج مصر — أرقام الطوارئ",
+      "en": "Orange Egypt — Emergency Numbers",
+      "url": "https://www.orange.eg/ar/help/emergency-numbers"
+    },
+    "qaliobia": {
+      "ar": "محافظة القليوبية — دليل التليفونات",
+      "en": "Qalyubia Governorate — Telephone Directory",
+      "url": "http://www.qaliobia.gov.eg/SitePages/SerEmergency.aspx?ID=1"
+    },
+    "newvalley": {
+      "ar": "محافظة الوادي الجديد — دليل تليفونات الطوارئ",
+      "en": "New Valley Governorate — Emergency Directory",
+      "url": "http://newvalley.gov.eg/Services/Pages/ServiceDetails.aspx?ServiceCode=13"
+    },
+    "cpa": {
+      "ar": "جهاز حماية المستهلك — أرقام تهمك",
+      "en": "Consumer Protection Agency — Numbers You Need",
+      "url": "https://cpa.gov.eg/ar-eg/%D8%A3%D8%B1%D9%82%D8%A7%D9%85-%D8%AA%D9%87%D9%85%D9%83"
+    },
+    "giza": {
+      "ar": "محافظة الجيزة — المجلس القومي للطفولة والأمومة",
+      "en": "Giza Governorate — National Council for Childhood & Motherhood",
+      "url": "http://www.giza.gov.eg/Boards/Council%20for%20Motherhood/DisProgram.aspx?ID=6"
+    },
+    "shakwa": {
+      "ar": "منظومة الشكاوى الحكومية الموحدة — مجلس الوزراء",
+      "en": "Unified Government Complaints System — Cabinet",
+      "url": "https://www.shakwa.eg/"
+    },
+    "mohp": {
+      "ar": "وزارة الصحة والسكان — الأسئلة الشائعة",
+      "en": "Ministry of Health & Population — FAQ",
+      "url": "https://www.mohp.gov.eg/FAQ.aspx"
+    }
+  },
+  "numbers": [
+    {
+      "id": "police",
+      "num": "122",
+      "cats": [
+        "emergency"
+      ],
+      "ar": "شرطة النجدة",
+      "en": "Police Emergency",
+      "desc_ar": "بلاغات الجرائم والحوادث والاستغاثة العاجلة على مستوى الجمهورية.",
+      "desc_en": "Report crimes, accidents and urgent calls for help nationwide.",
+      "src": "moi",
+      "quick": true
+    },
+    {
+      "id": "ambulance",
+      "num": "123",
+      "cats": [
+        "emergency"
+      ],
+      "ar": "الإسعاف",
+      "en": "Ambulance",
+      "desc_ar": "طلب سيارة إسعاف ونقل المصابين، يعمل على مدار الساعة.",
+      "desc_en": "Request an ambulance and casualty transport, around the clock.",
+      "src": "orange",
+      "quick": true
+    },
+    {
+      "id": "fire",
+      "num": "180",
+      "cats": [
+        "emergency"
+      ],
+      "ar": "المطافئ والحماية المدنية",
+      "en": "Fire & Civil Protection",
+      "desc_ar": "حرائق، إنقاذ، انهيار عقارات وحوادث كبرى.",
+      "desc_en": "Fires, rescue operations, building collapses and major incidents.",
+      "src": "moi",
+      "quick": true
+    },
+    {
+      "id": "traffic",
+      "num": "128",
+      "cats": [
+        "security"
+      ],
+      "ar": "شرطة المرور",
+      "en": "Traffic Police",
+      "desc_ar": "حوادث الطرق والمخالفات المرورية والاستفسارات المرورية.",
+      "desc_en": "Road accidents, traffic violations and traffic inquiries.",
+      "src": "orange",
+      "quick": true
+    },
+    {
+      "id": "tourism-police",
+      "num": "126",
+      "cats": [
+        "security"
+      ],
+      "ar": "شرطة السياحة",
+      "en": "Tourist Police",
+      "desc_ar": "مساعدة السائحين وبلاغات المناطق والمنشآت السياحية.",
+      "desc_en": "Help for tourists and reports from tourist areas and sites.",
+      "src": "orange"
+    },
+    {
+      "id": "public-security",
+      "num": "115",
+      "cats": [
+        "security"
+      ],
+      "ar": "قطاع الأمن العام",
+      "en": "Public Security Sector",
+      "desc_ar": "بلاغات ومتابعة قضايا الأمن العام والبحث الجنائي.",
+      "desc_en": "Reports and follow-up on public security and criminal investigation cases.",
+      "src": "moi"
+    },
+    {
+      "id": "cybercrime",
+      "num": "108",
+      "cats": [
+        "security"
+      ],
+      "ar": "مكافحة جرائم تقنية المعلومات",
+      "en": "Cybercrime Unit",
+      "desc_ar": "بلاغات الابتزاز الإلكتروني والنصب والتهديد والجرائم عبر الإنترنت.",
+      "desc_en": "Report online extortion, fraud, threats and internet crimes.",
+      "src": "moi"
+    },
+    {
+      "id": "highway",
+      "num": "01221110000",
+      "cats": [
+        "emergency"
+      ],
+      "ar": "نجدة الطرق السريعة",
+      "en": "Highway Emergency",
+      "desc_ar": "أعطال وحوادث على الطرق السريعة والمحاور (الإدارة العامة للمرور).",
+      "desc_en": "Breakdowns and accidents on highways and major corridors (Traffic Department).",
+      "src": "moi"
+    },
+    {
+      "id": "railway-police",
+      "num": "145",
+      "cats": [
+        "security"
+      ],
+      "ar": "شرطة السكك الحديدية",
+      "en": "Railway Police",
+      "desc_ar": "بلاغات داخل محطات وقطارات السكة الحديد.",
+      "desc_en": "Reports inside railway stations and trains.",
+      "src": "qaliobia"
+    },
+    {
+      "id": "electricity-emergency",
+      "num": "121",
+      "cats": [
+        "utilities"
+      ],
+      "ar": "طوارئ الكهرباء",
+      "en": "Electricity Emergency",
+      "desc_ar": "أعطال الكهرباء وانقطاع التيار وأعمدة أو أسلاك خطرة.",
+      "desc_en": "Power failures, outages and dangerous poles or wires.",
+      "src": "orange"
+    },
+    {
+      "id": "water",
+      "num": "125",
+      "cats": [
+        "utilities"
+      ],
+      "ar": "مياه الشرب والصرف الصحي",
+      "en": "Water & Sewerage",
+      "desc_ar": "انقطاع المياه، كسر المواسير، وطفح الصرف الصحي.",
+      "desc_en": "Water cuts, burst pipes and sewage overflow.",
+      "src": "qaliobia"
+    },
+    {
+      "id": "gas",
+      "num": "129",
+      "cats": [
+        "utilities"
+      ],
+      "ar": "طوارئ الغاز الطبيعي",
+      "en": "Natural Gas Emergency",
+      "desc_ar": "تسريب غاز أو انقطاع أو أعطال في شبكة الغاز.",
+      "desc_en": "Gas leaks, outages or faults in the gas network.",
+      "src": "orange"
+    },
+    {
+      "id": "electricity-complaints",
+      "num": "185",
+      "cats": [
+        "utilities"
+      ],
+      "ar": "شكاوى الكهرباء",
+      "en": "Electricity Complaints",
+      "desc_ar": "شكاوى الفواتير والخدمة مع شركات توزيع الكهرباء.",
+      "desc_en": "Billing and service complaints with electricity distribution companies.",
+      "src": "cpa"
+    },
+    {
+      "id": "landline-faults",
+      "num": "188",
+      "cats": [
+        "utilities"
+      ],
+      "ar": "أعطال التليفون الأرضي",
+      "en": "Landline Faults",
+      "desc_ar": "أعطال خطوط التليفون الأرضي التابعة للمصرية للاتصالات.",
+      "desc_en": "Faults on landline phones operated by Telecom Egypt.",
+      "src": "qaliobia"
+    },
+    {
+      "id": "telecom-complaints",
+      "num": "111",
+      "cats": [
+        "utilities"
+      ],
+      "ar": "شكاوى الاتصالات",
+      "en": "Telecom Complaints",
+      "desc_ar": "شكاوى خدمات التليفون والإنترنت مع المصرية للاتصالات.",
+      "desc_en": "Phone and internet service complaints with Telecom Egypt.",
+      "src": "cpa"
+    },
+    {
+      "id": "ntra",
+      "num": "155",
+      "cats": [
+        "utilities"
+      ],
+      "ar": "شكاوى جهاز تنظيم الاتصالات",
+      "en": "NTRA Complaints",
+      "desc_ar": "شكاوى خدمات الاتصالات من الجهاز القومي لتنظيم الاتصالات.",
+      "desc_en": "Telecom service complaints handled by the national regulator (NTRA).",
+      "src": "cpa"
+    },
+    {
+      "id": "drug-complaints",
+      "num": "19562",
+      "cats": [
+        "health"
+      ],
+      "ar": "شكاوى الصيدليات والأدوية",
+      "en": "Pharmacy & Drug Complaints",
+      "desc_ar": "بلاغات الأدوية المغشوشة أو المهربة أو رفض بيع الدواء.",
+      "desc_en": "Report counterfeit, smuggled or refused medicines.",
+      "src": "cpa"
+    },
+    {
+      "id": "health-insurance",
+      "num": "106",
+      "cats": [
+        "health"
+      ],
+      "ar": "التأمين الصحي — استفسارات",
+      "en": "Health Insurance — Inquiries",
+      "desc_ar": "استفسارات منتفعي التأمين الصحي ومواعيد اللجان الطبية.",
+      "desc_en": "Inquiries for health insurance beneficiaries and medical committee appointments.",
+      "src": "mohp"
+    },
+    {
+      "id": "crisis-room",
+      "num": "114",
+      "cats": [
+        "government"
+      ],
+      "ar": "غرفة الأزمات والكوارث",
+      "en": "Crisis & Disaster Room",
+      "desc_ar": "الإبلاغ عن الأزمات والكوارث العامة على مستوى المحافظات.",
+      "desc_en": "Report public crises and disasters at governorate level.",
+      "src": "newvalley"
+    },
+    {
+      "id": "government-complaints",
+      "num": "16528",
+      "cats": [
+        "government"
+      ],
+      "ar": "منظومة الشكاوى الحكومية",
+      "en": "Government Complaints",
+      "desc_ar": "تقديم شكوى أو طلب لأي جهة حكومية ومتابعتها.",
+      "desc_en": "File and track a complaint or request with any government body.",
+      "src": "shakwa"
+    },
+    {
+      "id": "civil-registry-express",
+      "num": "15340",
+      "cats": [
+        "government"
+      ],
+      "ar": "الأحوال المدنية — خدمات فورية",
+      "en": "Civil Registry — Express",
+      "desc_ar": "الاستعلام عن الخدمات الفورية لقطاع الأحوال المدنية.",
+      "desc_en": "Inquiries about express civil registry services.",
+      "src": "moi"
+    },
+    {
+      "id": "civil-registry-info",
+      "num": "16582",
+      "cats": [
+        "government"
+      ],
+      "ar": "الأحوال المدنية — استفسارات",
+      "en": "Civil Registry — Inquiries",
+      "desc_ar": "استفسارات الرقم القومي وشهادات الميلاد والوفاة.",
+      "desc_en": "Inquiries on national ID, birth and death certificates.",
+      "src": "moi"
+    },
+    {
+      "id": "child-helpline",
+      "num": "16000",
+      "cats": [
+        "government"
+      ],
+      "ar": "نجدة الطفل",
+      "en": "Child Helpline",
+      "desc_ar": "خط مجاني على مدار الساعة لبلاغات الأطفال المعرضين للخطر حتى 18 عامًا.",
+      "desc_en": "Free 24/7 line for reports on children at risk, up to age 18.",
+      "src": "giza"
+    },
+    {
+      "id": "consumer-protection",
+      "num": "19588",
+      "cats": [
+        "government"
+      ],
+      "ar": "جهاز حماية المستهلك",
+      "en": "Consumer Protection Agency",
+      "desc_ar": "شكاوى الأسعار والسلع والخدمات وحقوق المستهلك.",
+      "desc_en": "Complaints about prices, goods, services and consumer rights.",
+      "src": "cpa"
+    },
+    {
+      "id": "environment",
+      "num": "19808",
+      "cats": [
+        "government"
+      ],
+      "ar": "جهاز شئون البيئة",
+      "en": "Environmental Affairs Agency",
+      "desc_ar": "بلاغات التلوث وأدخنة المصانع والمخلفات البيئية.",
+      "desc_en": "Report pollution, factory smoke and environmental waste.",
+      "src": "qaliobia"
+    },
+    {
+      "id": "directory",
+      "num": "140",
+      "cats": [
+        "government"
+      ],
+      "ar": "دليل التليفونات",
+      "en": "Directory Inquiries",
+      "desc_ar": "الاستعلام عن أرقام التليفونات الأرضية.",
+      "desc_en": "Look up landline telephone numbers.",
+      "src": "qaliobia"
+    }
+  ]
+}
